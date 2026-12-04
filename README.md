@@ -4,6 +4,10 @@
 
 A development prototype for personal safety workflows: incident reporting, location sharing, volunteer response, and incident messaging. The repository contains an Expo / React Native client and an Express / MySQL backend. Some internal directory and package names retain the earlier `resqher` name.
 
+## Project demo
+
+[Watch the SheSafe demo video](SheSafe_Demo_Final.mp4)
+
 ## Implemented source areas
 
 - Incident creation, cancellation, resolution, responder acceptance, and history.
