@@ -6,7 +6,7 @@ A development prototype for personal safety workflows: incident reporting, locat
 
 ## Project demo
 
-[Watch the SheSafe demo video](SheSafe_Demo_Final.mp4)
+https://github.com/user-attachments/assets/b9dfb037-8529-4c80-ae6d-1b74f5d8324b
 
 ## Implemented source areas
 
